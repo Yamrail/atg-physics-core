@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // ATG_SOFTBODY_AVX2_500DANCE_002
 // 500-Avatar Simultaneous Idol Dance (BPM 132, 3,000 Movable Nodes, 6,000 Steps @ 60 Hz)
 // Comparison:

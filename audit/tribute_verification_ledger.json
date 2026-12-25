@@ -1,0 +1,100 @@
+{
+  "schema": "YR_ATG_PHYSICS_AUDIT_C_TRIBUTE_LEDGER_R001",
+  "work_order_id": "ATG_PHYSICS_CORE_PRERELEASE_PUBLISH_R003",
+  "generated_at_utc": "2026-12-25T14:01:32Z",
+  "legal_vs_voluntary_separation": {
+    "legally_binding_documents": [
+      "LICENSE",
+      "COPYRIGHT",
+      "NOTICE",
+      "THIRD_PARTY_LICENSES.md"
+    ],
+    "voluntary_tribute_document": "TRIBUTE_AND_ACKNOWLEDGEMENTS.md",
+    "license_text_unmodified": true,
+    "anti_endorsement_clause_present_ja_en": true,
+    "primary_language": "ja",
+    "secondary_language": "en"
+  },
+  "entries": [
+    {
+      "id": "TRB-001",
+      "name_ja": "あしやまひろこ氏",
+      "name_en": "Hiroko Ashiyama",
+      "organization_role_ja": "VN3ライセンス（Virtual Native 3D-Model License）主宰・開発者／メタバース・3Dアバター利用規約文化の開拓者（官民連携会議構成員等を歴任）",
+      "organization_role_en": "Founder and lead organizer of the VN3 License (Virtual Native 3D-Model License); pioneer of 3D avatar and metaverse licensing culture and public-private legal study contributor",
+      "verified_contribution": "Created and maintained the VN3 License template widely used across 3D avatars and VRM models; contributed to public-private legal frameworks protecting virtual creators and users. Passed away on September 15, 2026.",
+      "primary_sources_checked": [
+        "https://www.vn3.org/",
+        "Cabinet Secretariat / MIC / METI public-private study group records on metaverse legal issues (cas.go.jp / soumu.go.jp)",
+        "Public obituary / memorial announcements (September 2026, note.com / vn3.org)"
+      ],
+      "factual_correction_note": "CRITICAL AUDIT C CLARIFICATION: The work order referred to 'VRMライセンス生みの親（あしやま氏）'. Primary sources verify that Hiroko Ashiyama founded the VN3 License (widely used for 3D avatars including VRM models), whereas the VRM file format specification and VRM 1.0 License (https://vrm.dev/licenses/1.0/) were authored and standardized by the VRM Consortium (including technical lead Shinnosuke Iwaki and consortium contributors). TRIBUTE_AND_ACKNOWLEDGEMENTS.md accurately honors Hiroko Ashiyama for VN3 License and 3D avatar licensing culture AND separately credits VRM Consortium for the VRM specification and VRM 1.0 License, avoiding factual conflation.",
+      "endorsement_risk_check": "PASS (Explicit disclaimer states no endorsement, sponsorship, affiliation, or joint development).",
+      "ja_en_parity_check": "VERIFIED_WITHIN_SCOPE",
+      "status": "VERIFIED_WITHIN_SCOPE",
+      "owner_sign_off": {
+        "approved": true,
+        "approved_by": "HUMAN_OWNER",
+        "approved_at": "2026-12-25T23:16:00+09:00"
+      }
+    },
+    {
+      "id": "TRB-002",
+      "name_ja": "一般社団法人VRMコンソーシアム および VRM仕様策定・実装者各位",
+      "name_en": "VRM Consortium and VRM Specification Authors & Contributors",
+      "organization_role_ja": "VRM規格（VRM 0.x / VRM 1.0, VRMC_vrm, VRMC_springBone, VRMC_materials_mtoon）および VRM 1.0 ライセンス策定団体",
+      "organization_role_en": "Standardization body behind the VRM specification (VRM 0.x / 1.0, VRMC_vrm, VRMC_springBone, VRMC_materials_mtoon) and the VRM 1.0 License",
+      "verified_contribution": "Open 3D avatar file format, SpringBone specification, MToon specification, and embedded avatar rights metadata framework.",
+      "primary_sources_checked": [
+        "https://vrm-consortium.org/",
+        "https://vrm.dev/licenses/1.0/",
+        "https://github.com/vrm-c/vrm-specification"
+      ],
+      "endorsement_risk_check": "PASS",
+      "ja_en_parity_check": "VERIFIED_WITHIN_SCOPE",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "id": "TRB-003",
+      "name_ja": "The Khronos Group Inc. (glTF 2.0)",
+      "name_en": "The Khronos Group Inc. (glTF 2.0)",
+      "organization_role_ja": "glTF 2.0 国際標準規格策定団体",
+      "organization_role_en": "Standards consortium for the glTF 2.0 specification",
+      "verified_contribution": "Open 3D transmission format underlying VRM.",
+      "primary_sources_checked": [
+        "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html"
+      ],
+      "endorsement_risk_check": "PASS",
+      "ja_en_parity_check": "VERIFIED_WITHIN_SCOPE",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "id": "TRB-004",
+      "name_ja": "先行物理シミュレーション研究者各位（PBD / XPBD / 連続体・拘束力学）",
+      "name_en": "Prior Physics Simulation Researchers (PBD / XPBD / Constraint Dynamics)",
+      "organization_role_ja": "Matthias Mueller, Miles Macklin, Nuttapong Chentanez ほか関連研究者",
+      "organization_role_en": "Matthias Mueller, Miles Macklin, Nuttapong Chentanez, and related researchers",
+      "verified_contribution": "Position Based Dynamics (2007) and Extended Position Based Dynamics (MIG 2016), serving as foundational prior work and fair benchmark baselines.",
+      "primary_sources_checked": [
+        "Macklin et al., XPBD: Position-Based Simulation of Compliant Constrained Dynamics, MIG 2016"
+      ],
+      "endorsement_risk_check": "PASS",
+      "ja_en_parity_check": "VERIFIED_WITHIN_SCOPE",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    },
+    {
+      "id": "TRB-005",
+      "name_ja": "Quaternius (Universal Animation Library, CC0-1.0)",
+      "name_en": "Quaternius (Universal Animation Library, CC0-1.0)",
+      "organization_role_ja": "CC0 3Dアニメーション素材制作者",
+      "organization_role_en": "Creator of CC0 3D animation assets",
+      "verified_contribution": "Public-domain (CC0-1.0) humanoid animation library used for non-trivial motion evaluation.",
+      "primary_sources_checked": [
+        "bench/v049r3_quaternius_toon_showcase/assets_motion/LICENSE (CC0-1.0 verbatim)"
+      ],
+      "endorsement_risk_check": "PASS",
+      "ja_en_parity_check": "VERIFIED_WITHIN_SCOPE",
+      "status": "VERIFIED_WITHIN_SCOPE"
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 #pragma once
 
 #include <array>

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // Windows Media Foundation H.264 + AAC MP4 Muxer
 // Reads top-down BGRA32 video frames from stdin + 16-bit 48kHz Stereo WAV file,
 // interleaves H.264 (8 Mbps) + AAC (192 kbps) into a single MP4.

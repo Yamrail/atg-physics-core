@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // Decodes and verifies BOTH Video (H.264) and Audio (AAC) streams in an MP4 via IMFSourceReader
 // Usage: mf_mp4_verify_av.exe <in.mp4> <frame1> <out1.bmp> [frame2 out2.bmp ...]
 

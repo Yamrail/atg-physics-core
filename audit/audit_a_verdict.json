@@ -1,0 +1,37 @@
+{
+  "schema": "YR_ATG_PHYSICS_AUDIT_A_VERDICT_R002",
+  "work_order_id": "ATG_PHYSICS_CORE_PRERELEASE_AUDIT_DOCS_R002",
+  "generated_at_utc": "2026-12-25T14:12:40Z",
+  "track": "AUDIT_A_THIRD_PARTY_RIGHTS",
+  "verdict": "VERIFIED_WITHIN_SCOPE",
+  "code_cleanroom_status": "VERIFIED_WITHIN_SCOPE",
+  "policy_source_path": "staging/ATG_LICENSE_AUDIT_POLICY.md",
+  "policy_source_sha256": "485c43606cf074dc2a7d4a6a27b95458b870bca3832a1fb0cf5bb710ced25398",
+  "remediated_items": [
+    {
+      "id": "A-HOLD-001",
+      "status": "RESOLVED",
+      "evidence": "80/80 (100.0%) staged self-authored source files in staging/src/ carry SPDX-License-Identifier: AGPL-3.0-or-later and copyright headers; zero third-party files modified."
+    },
+    {
+      "id": "A-HOLD-002",
+      "status": "DOCUMENTED_AND_NON_BUNDLED",
+      "evidence": "Quaternius UAL1_Standard.fbx (CC0-1.0) GitHub mirror provenance explicitly documented in THIRD_PARTY_LICENSES.md and THIRD_PARTY_RIGHTS_AUDIT.md; raw FBX excluded from code repo."
+    },
+    {
+      "id": "A-HOLD-003",
+      "status": "RESOLVED",
+      "evidence": "staging/ATG_LICENSE_AUDIT_POLICY.md placed under repository control (sha256=485c43606cf074dc2a7d4a6a27b95458b870bca3832a1fb0cf5bb710ced25398)."
+    }
+  ],
+  "blocking_items": [],
+  "verified_facts": [
+    "Zero UniVRM source code copied (VRM 1.0 specification reference only).",
+    "Zero Khronos/tinygltf/nlohmann source code copied (glTF 2.0 specification reference only).",
+    "Zero third-party TTF/OTF fonts bundled (5x7 HUD font is self-authored).",
+    "Zero Microsoft Windows SDK headers or binaries redistributed.",
+    "Zero VRM model binaries bundled in staging/, RC ZIPs, or ./release/.",
+    "Official GNU AGPLv3 verbatim text verified (sha256=d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee).",
+    "100.0% (80/80) SPDX-License-Identifier: AGPL-3.0-or-later coverage verified on staging/src/."
+  ]
+}

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // ATG_SOFTBODY_PRO_SHOWDOWN_20K_006
 // Fair, Full-Strength AVX2 8-Lane SoA Showdown (20,000 Movable Nodes = 500 Avatars x 40 Nodes):
 //   1) pro_verlet_avx2_f32_iter1 : AVX2 SoA Verlet + 1 distance projection + simple drag + branchless colliders

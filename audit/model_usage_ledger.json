@@ -1,0 +1,116 @@
+{
+  "schema": "YR_ATG_PHYSICS_AUDIT_B_MODEL_LEDGER_R001",
+  "work_order_id": "ATG_PHYSICS_CORE_PRERELEASE_AUDIT_DOCS_R001",
+  "generated_at_utc": "2026-12-25T14:01:32Z",
+  "non_bundling_verification": {
+    "rc_zip_checks": {
+      "bench/v049r4_visual_rebuild/ATG_PHYSICS_CORE_V049R4_GEMINI_VISUAL_EVIDENCE_RC.zip": {
+        "exists": true,
+        "entry_count": 22,
+        "vrm_files_found": [],
+        "derived_mesh_pack_found": [],
+        "non_bundled_verified": true
+      },
+      "bench/v049r3_quaternius_toon_showcase/ATG_PHYSICS_CORE_V049R3_QUATERNIUS_TOON_RC.zip": {
+        "exists": true,
+        "entry_count": 53,
+        "vrm_files_found": [],
+        "derived_mesh_pack_found": [],
+        "non_bundled_verified": true
+      }
+    },
+    "release_dir_vrm_files": [],
+    "non_bundling_grants_media_publication_rights": false
+  },
+  "models": [
+    {
+      "model_id": "MOD-001",
+      "filename": "deltamon_v1.2.vrm",
+      "display_name": "デルタもんVRM1.0",
+      "version": "1.2",
+      "vrm_spec_version": "1.0",
+      "size_bytes": 34023676,
+      "sha256": "6113a94b80d2185a191067e80a6812bf6a73ffb27a4c81c67ab4d0ecd49b898b",
+      "rights_holder": "BlendAI",
+      "license_url": "https://vrm.dev/licenses/1.0/",
+      "vrm_metadata": {
+        "allowRedistribution": false,
+        "modification": "prohibited",
+        "avatarPermission": "onlyAuthor",
+        "commercialUsage": "personalNonProfit",
+        "creditNotation": "required",
+        "allowExcessivelyViolentUsage": false,
+        "allowExcessivelySexualUsage": false,
+        "allowPoliticalOrReligiousUsage": false,
+        "allowAntisocialOrHateUsage": false
+      },
+      "external_guideline_verification": "UNKNOWN (Full external BlendAI terms of service / individual written permission not verified in workspace)",
+      "use_case_permissions": {
+        "local_noncommercial_research": "PERMITTED_LOCAL_ONLY (subject to BlendAI terms)",
+        "commercial_usage": "PROHIBITED",
+        "model_modification": "PROHIBITED",
+        "model_binary_redistribution": "PROHIBITED (Verified NOT bundled)",
+        "public_screenshots_and_videos": "UNKNOWN -> RIGHTS_HOLD (Non-bundling does NOT authorize public video/image distribution; avatarPermission=onlyAuthor & commercialUsage=personalNonProfit require explicit author clearance)",
+        "derived_geometry_caches_sdf_d3d11_pack": "PROHIBITED -> ISOLATED_LOCAL_ONLY",
+        "aggregate_numerical_metrics_json": "CONDITIONAL_REVIEW (No geometry/texture embedded; credit notation 'BlendAI / デルタもんVRM1.0' required if model is named)"
+      },
+      "isolation_status": "ISOLATED_LOCAL_GITIGNORED"
+    },
+    {
+      "model_id": "MOD-002",
+      "filename": "deltamon_swimsuits_v1.2.vrm",
+      "display_name": "デルタもん(スク水)",
+      "version": "1.1",
+      "vrm_spec_version": "1.0",
+      "size_bytes": 50534432,
+      "sha256": "e21d418f6d3e2dc1ae00760ac4814baf6ca4bf1e622f0c2682565bd8e4e9daee",
+      "rights_holder": "BlendAI",
+      "license_url": "https://vrm.dev/licenses/1.0/",
+      "vrm_metadata": {
+        "allowRedistribution": false,
+        "modification": "prohibited",
+        "avatarPermission": "onlyAuthor",
+        "commercialUsage": "personalNonProfit",
+        "creditNotation": "required",
+        "allowExcessivelyViolentUsage": false,
+        "allowExcessivelySexualUsage": false,
+        "allowPoliticalOrReligiousUsage": false,
+        "allowAntisocialOrHateUsage": false
+      },
+      "external_guideline_verification": "UNKNOWN",
+      "use_case_permissions": {
+        "local_noncommercial_research": "EXCLUDED_FROM_V035_PLUS_PRIMARY_SUITE",
+        "commercial_usage": "PROHIBITED",
+        "model_modification": "PROHIBITED",
+        "model_binary_redistribution": "PROHIBITED (Verified NOT bundled)",
+        "public_screenshots_and_videos": "UNKNOWN -> RIGHTS_HOLD (Excluded from public staging)",
+        "derived_geometry_caches": "PROHIBITED -> ISOLATED_LOCAL_ONLY",
+        "aggregate_numerical_metrics_json": "HISTORICAL_ONLY_NOT_STAGED"
+      },
+      "isolation_status": "ISOLATED_LOCAL_GITIGNORED"
+    },
+    {
+      "model_id": "MOD-003",
+      "filename": "Procedural Synthetic 6-node / 40-node Topologies (atg_softbody_bench_topology.hpp)",
+      "display_name": "Synthetic Procedural Benchmark Geometry",
+      "version": "v0.1.0-alpha",
+      "vrm_spec_version": "N/A (Parametric C++ math)",
+      "size_bytes": 0,
+      "sha256": "SELF_AUTHORED_PROCEDURAL",
+      "rights_holder": "Takehiro Otsu",
+      "license_url": "AGPL-3.0-or-later (new) / MIT (v0.1.0-alpha)",
+      "vrm_metadata": null,
+      "external_guideline_verification": "NOT_APPLICABLE (Self-authored)",
+      "use_case_permissions": {
+        "local_noncommercial_research": "VERIFIED_WITHIN_SCOPE",
+        "commercial_usage": "VERIFIED_WITHIN_SCOPE (subject to code license)",
+        "model_modification": "VERIFIED_WITHIN_SCOPE",
+        "model_binary_redistribution": "VERIFIED_WITHIN_SCOPE",
+        "public_screenshots_and_videos": "VERIFIED_WITHIN_SCOPE",
+        "derived_geometry_caches": "VERIFIED_WITHIN_SCOPE",
+        "aggregate_numerical_metrics_json": "VERIFIED_WITHIN_SCOPE"
+      },
+      "isolation_status": "SELF_AUTHORED_CLEAN"
+    }
+  ]
+}

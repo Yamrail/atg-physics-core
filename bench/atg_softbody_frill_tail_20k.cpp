@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // ATG_SOFTBODY_500DANCE_FRILL_TAIL_STRESS_005
 // 500 Avatars x 40 Movable Nodes = 20,000 Movable Nodes:
 //   - Slots  0..5  : bust_lr (6 nodes, VRM 1.0 VRMC_springBone read-only topology)

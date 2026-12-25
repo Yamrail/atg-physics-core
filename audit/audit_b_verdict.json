@@ -1,0 +1,22 @@
+{
+  "schema": "YR_ATG_PHYSICS_AUDIT_B_VERDICT_R001",
+  "work_order_id": "ATG_PHYSICS_CORE_PRERELEASE_AUDIT_DOCS_R002",
+  "generated_at_utc": "2026-12-25T14:12:40Z",
+  "track": "AUDIT_B_MODEL_USAGE_PERMISSION",
+  "verdict": "HOLD",
+  "model_non_bundling_verified": true,
+  "video_and_screenshot_publication_verdict": "RIGHTS_HOLD",
+  "blocking_items": [
+    {
+      "id": "B-HOLD-001",
+      "severity": "PUBLICATION_BLOCKER_FOR_MEDIA",
+      "description": "Public video/screenshot distribution featuring deltamon_v1.2.vrm (v0.4.9 R2/R3/R4 MP4s and PNGs) is UNKNOWN / RIGHTS_HOLD because VRM metadata specifies avatarPermission=onlyAuthor, commercialUsage=personalNonProfit, allowRedistribution=false, modification=prohibited, and no written BlendAI publication permission or verified official guideline authorization is on file."
+    },
+    {
+      "id": "B-HOLD-002",
+      "severity": "ISOLATION_MANDATORY",
+      "description": "Derived binary geometry/SDF caches (deltamon_v12_d3d11_pack.bin, baked SDF grids) must remain permanently excluded from all public repositories and archives."
+    }
+  ],
+  "separation_decision": "Code-only prerelease track (AGPL-3.0-or-later) is legally separable from BlendAI model-rendered videos/images, which MUST remain under RIGHTS_HOLD until explicit human rights clearance or replacement with CC0/explicitly-permitted VRM models."
+}

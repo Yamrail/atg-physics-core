@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // ATG_SOFTBODY_PRO_SHOWDOWN_AV_VIDEO_007 - 12s 60fps 4-Way Showdown + 500-Avatar Finale Renderer
 // Reads REAL physics dump ./bench/out/showdown_4way.bin and pipes top-down BGRA32 + showdown_bgm_48k.wav
 // into mf_mp4_av_encoder.exe -> ./bench/out/atg_pro_showdown_sound_60fps.mp4 (H.264 + AAC 48kHz Stereo).

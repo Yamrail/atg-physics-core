@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
 // ATG_SOFTBODY_PRO_SHOWDOWN_AV_VIDEO_007 - 4-Way Real Physics Dumper & BPM132 Audio Synthesizer
 // 1) Runs all 4 real AVX2 8-lane SoA solvers (Verlet iter1 / XPBD sub2 / XPBD sub4 / ATG AVX2)
 //    on 20,000 nodes across Act 1 (Dance), Act 2 (+2.0m Instant Warp), Act 3 (CFL HOLD + 500-Avatar Finale)

@@ -1,0 +1,85 @@
+NOTICE — ATG Physics Core (VRM-Oriented GitHub Prerelease Candidate)
+Language Authority: English is authoritative (Primary). Japanese below is a
+reference translation (Secondary) verified for semantic parity.
+
+================================================================================
+ENGLISH (AUTHORITATIVE / PRIMARY)
+================================================================================
+
+This `NOTICE` file contains legally required attribution, copyright, and
+boundary notices ONLY. Voluntary expressions of respect, gratitude, and
+condolence are strictly separated in `TRIBUTE_AND_ACKNOWLEDGEMENTS.md`.
+
+1. Primary Project Notice
+   ATG Physics Core — Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
+   Licensed under GNU Affero General Public License v3.0 or later
+   (`SPDX-License-Identifier: AGPL-3.0-or-later`). See `LICENSE` (verbatim).
+
+2. Referenced Public Specifications (Clean-Room; No Third-Party Code Included)
+   - VRM 1.0 Specification (`VRMC_vrm`, `VRMC_springBone`, `VRMC_materials_mtoon`)
+     Published by VRM Consortium (https://github.com/vrm-c/vrm-specification).
+     No UniVRM source code is copied or bundled.
+   - glTF 2.0 Specification
+     Published by The Khronos Group Inc. (https://registry.khronos.org/glTF/).
+     No Khronos/tinygltf/cgltf source code is copied or bundled.
+
+3. External Motion Asset Used in Offline Evaluation (Not Bundled in Code Repo)
+   Offline rendering evaluation referenced Quaternius Universal Animation
+   Library Standard (`UAL1_Standard.fbx`, `CC0-1.0` public domain dedication,
+   acquired via GitHub mirror `IAFahim/quaternius.universalAnimationLibrary.standard`).
+   The raw FBX is NOT bundled in the code repository. `CC0-1.0` applies solely
+   to the motion data and does NOT grant rights over any VRM character model.
+
+4. System Toolchain and OS Libraries (Not Redistributed)
+   Windows builds link against standard OS/compiler libraries from Microsoft
+   Visual C++ (MSVC) and Windows SDK (Win32, D3D11, DXGI, DirectXMath, Windows
+   Media Foundation, PSAPI) under AGPLv3 Section 1 System Library exception.
+   No Microsoft headers or redistributable binaries are included.
+
+5. VRM Character Models (Strictly Excluded / RIGHTS_HOLD)
+   Third-party VRM models used in local testing (`deltamon_v1.2.vrm` and
+   `deltamon_swimsuits_v1.2.vrm`, Copyright BlendAI, VRM 1.0 metadata:
+   `allowRedistribution=false`, `modification=prohibited`,
+   `avatarPermission=onlyAuthor`, `commercialUsage=personalNonProfit`,
+   `creditNotation=required`) are strictly EXCLUDED from this repository and
+   all distribution archives. Videos/screenshots depicting them remain under
+   `RIGHTS_HOLD`. See `MODEL_USAGE_POLICY.md`.
+
+6. No Endorsement
+   Mention of any specification, organization, author, or third-party asset
+   does NOT imply endorsement, sponsorship, affiliation, or joint development.
+
+================================================================================
+日本語（参考訳 / SECONDARY）
+================================================================================
+
+本 `NOTICE` は法的に必須の帰属・著作権・境界通知のみを記載します。任意の
+敬意・感謝・哀悼は `TRIBUTE_AND_ACKNOWLEDGEMENTS.md` へ厳格に分離しています。
+
+1. プロジェクト通知
+   ATG Physics Core — Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
+   `AGPL-3.0-or-later` 適用（公式原文は `LICENSE` 参照）。
+
+2. 参照公開仕様（クリーンルーム実装・第三者コード非同梱）
+   - VRM 1.0 仕様（VRMコンソーシアム公開。UniVRM ソースコード流用なし）
+   - glTF 2.0 仕様（The Khronos Group Inc. 公開。外部パーサ流用なし）
+
+3. オフライン評価用外部モーション素材（コードリポジトリ非同梱）
+   Quaternius Universal Animation Library Standard（`UAL1_Standard.fbx`, `CC0-1.0`,
+   GitHub ミラー `IAFahim/quaternius.universalAnimationLibrary.standard` 経由取得）
+   をオフライン評価に参照しましたが、FBX 本体はコードリポジトリに非同梱です。
+   `CC0-1.0` はモーション素材のみに適用され、VRM モデルの権利を付与しません。
+
+4. システムツールチェインおよび OS ライブラリ（非再配布）
+   MSVC および Windows SDK（Win32 / D3D11 / DXGI / DirectXMath / Media Foundation
+   / PSAPI）の標準システムライブラリにリンクしますが、ヘッダやバイナリは再配布
+   しません。
+
+5. VRM キャラクターモデル（厳格除外・RIGHTS_HOLD）
+   ローカル検証に使用した BlendAI 権利の VRM モデル（`deltamon_v1.2.vrm`,
+   `deltamon_swimsuits_v1.2.vrm`）はリポジトリおよび全配布アーカイブから厳格に
+   除外されています。同モデルを描画した動画・スクショは `RIGHTS_HOLD` 維持です。
+
+6. 協賛・承認の否認
+   本書への記載は、いかなる団体・個人による協賛・承認・提携・共同開発も意味
+   しません。

@@ -1,0 +1,76 @@
+COPYRIGHT — ATG Physics Core (VRM-Oriented GitHub Prerelease Candidate)
+Language Authority: English is authoritative (Primary). Japanese below is a
+reference translation (Secondary) verified for semantic parity.
+
+================================================================================
+ENGLISH (AUTHORITATIVE / PRIMARY)
+================================================================================
+
+Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
+
+1. Self-Authored Code License Declaration
+   All self-authored source code, headers, build scripts, and documentation in
+   this VRM-oriented GitHub prerelease candidate are licensed under the GNU
+   Affero General Public License, version 3 or later:
+
+       SPDX-License-Identifier: AGPL-3.0-or-later
+
+   The official, unmodified English text of the GNU AGPLv3 is provided in
+   `LICENSE`. `AGPL-3.0-only` is NOT used. No translation or summary modifies
+   the legal effect of the official English GNU AGPLv3 text.
+
+2. Covered Scope (Unity Asset Store Edition Out of Scope)
+   This declaration covers exclusively original works authored by Takehiro Otsu:
+   - ATG Physics Core (`Core`)
+   - Soft-body / SDF / adaptive contact constraint solver (`Solver`)
+   - Self-authored VRM compatibility adapters and clean-room GLB/VRM 1.0 JSON
+     parsers (`adapters/vrm_compat` and equivalent modules)
+   - Self-authored benchmarks, forensic tools, offline D3D11/Media Foundation
+     renderers, and the self-authored 5x7 ASCII HUD font (`hud_font_5x7.hpp`)
+   All 80/80 (100.0%) staged self-authored source files in `staging/src/` carry
+   `SPDX-License-Identifier: AGPL-3.0-or-later` and copyright headers.
+
+3. License Transition Notice (v0.1.0-alpha MIT -> AGPL-3.0-or-later)
+   An earlier benchmark prerelease (`v0.1.0-alpha`) was published by the sole
+   copyright holder (Takehiro Otsu) under the MIT License. Rights already
+   granted under the MIT License for distributed `v0.1.0-alpha` copies are NOT
+   revoked and remain governed by MIT. Starting from this VRM-oriented
+   prerelease candidate and subsequent releases, self-authored code transitions
+   to `AGPL-3.0-or-later`.
+
+4. Non-Override of Third-Party Rights
+   Nothing in this `COPYRIGHT` file or in `LICENSE` claims ownership over or
+   overrides the license terms of any third-party library, specification,
+   motion asset, or VRM character model. See `THIRD_PARTY_LICENSES.md`,
+   `LICENSE_BOUNDARY.md`, and `MODEL_USAGE_POLICY.md`.
+
+================================================================================
+日本語（参考訳 / SECONDARY）
+================================================================================
+
+Copyright (C) 2026 Takehiro Otsu (YamRail / SIEVE)
+
+1. 自作コードのライセンス宣言
+   本 VRM 向け GitHub プレリリース公開候補に含まれる自作ソースコード・ヘッダ・
+   ビルドスクリプト・文書は、GNU Affero General Public License v3 以降
+   （`SPDX-License-Identifier: AGPL-3.0-or-later`）の下で提供されます。
+   `LICENSE` に公式英文全文を無改変で収録しており、`AGPL-3.0-only` は使用
+   しません。和文参考訳は公式英文 AGPLv3 の法的効力を変更しません。
+
+2. 適用対象範囲（Unity Asset Store 版は対象外）
+   Takehiro Otsu が独自に執筆した Core、Solver、自作 VRM 互換アダプター
+   （`adapters/vrm_compat` 等）、ベンチマーク・検証ツール、オフライン描画ツール、
+   および自作 5x7 ASCII HUD フォント（`hud_font_5x7.hpp`）のみを対象とします。
+   `staging/src/` に配置された自作ソース全 80/80 ファイル（100.0%）へ
+   `SPDX-License-Identifier: AGPL-3.0-or-later` および著作権ヘッダを付与済みです。
+
+3. ライセンス移行注記（v0.1.0-alpha MIT → AGPL-3.0-or-later）
+   過去のベンチマーク版プレリリース（`v0.1.0-alpha`）は単独著作権者である
+   Takehiro Otsu により MIT ライセンスで公開されました。既に MIT で頒布された
+   `v0.1.0-alpha` コピーの権利は取り消されず、引き続き MIT が適用されます。
+   本プレリリース候補以降の新規・更新版自作コードへ `AGPL-3.0-or-later` を
+   適用します。
+
+4. 第三者権利の非上書き
+   本ファイルおよび `LICENSE` は、いかなる第三者ライブラリ・規格・モーション素材・
+   VRM モデルの権利を上書きするものではありません。

@@ -1,0 +1,19 @@
+# Strictly exclude third-party VRM models, media, binaries, and caches
+*.vrm
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bin
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.zip
+assets_local/
+cache/
+out/
+__pycache__/

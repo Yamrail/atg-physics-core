@@ -1,0 +1,23 @@
+{
+  "schema": "YR_ATG_PHYSICS_AUDIT_C_VERDICT_R001",
+  "work_order_id": "ATG_PHYSICS_CORE_PRERELEASE_PUBLISH_R003",
+  "generated_at_utc": "2026-12-25T14:12:40Z",
+  "track": "AUDIT_C_TRIBUTE_AND_ACKNOWLEDGEMENTS",
+  "verdict": "VERIFIED_WITHIN_SCOPE",
+  "blocking_items": [],
+  "verified_facts": [
+    "Legally binding notices (LICENSE, COPYRIGHT, NOTICE, THIRD_PARTY_LICENSES.md) are strictly separated from voluntary tribute (TRIBUTE_AND_ACKNOWLEDGEMENTS.md).",
+    "GNU AGPLv3 LICENSE text is unmodified.",
+    "Explicit anti-endorsement / no-affiliation / no-joint-development disclaimers are included in both Japanese (primary) and English (secondary).",
+    "Japanese (primary) and English (secondary) sections are semantically aligned."
+  ],
+  "remediated_items": [
+    {
+      "id": "C-HOLD-001",
+      "status": "RESOLVED",
+      "approved_by": "HUMAN_OWNER",
+      "approved_at": "2026-12-25T23:16:00+09:00",
+      "evidence": "Human owner explicitly approved the corrected Hiroko Ashiyama (VN3 License) vs. VRM Consortium (VRM 1.0) wording in TRIBUTE_AND_ACKNOWLEDGEMENTS.md (c_hold_001_tribute_approved=true)."
+    }
+  ]
+}

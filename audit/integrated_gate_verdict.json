@@ -1,0 +1,58 @@
+{
+  "schema": "YR_ATG_PHYSICS_INTEGRATED_GATE_VERDICT_R003",
+  "work_order_id": "ATG_PHYSICS_CORE_PRERELEASE_PUBLISH_R003",
+  "generated_at_utc": "2026-12-25T14:12:40Z",
+  "overall_release_verdict": "CODE_TRACK_APPROVED_MEDIA_TRACK_RIGHTS_HOLD",
+  "code_track_release_status": "APPROVED_BY_HUMAN",
+  "media_track_release_status": "RIGHTS_HOLD",
+  "release_authority": "HUMAN_ONLY",
+  "auto_publish_prohibited": true,
+  "language_authority_verified": {
+    "LICENSE": "UNALTERED_OFFICIAL_ENGLISH_AGPLV3",
+    "TRIBUTE_AND_ACKNOWLEDGEMENTS.md": "JAPANESE_PRIMARY_ENGLISH_SECONDARY",
+    "other_7_docs_and_policy": "ENGLISH_PRIMARY_JAPANESE_SECONDARY"
+  },
+  "tracks": {
+    "code_prerelease_track": {
+      "license": "AGPL-3.0-or-later",
+      "status": "APPROVED_BY_HUMAN",
+      "spdx_coverage": "80/80 (100.0%)",
+      "remaining_actions_before_human_approval": []
+    },
+    "model_derived_media_track": {
+      "scope": "v0.4.9 R2/R3/R4 videos & screenshots featuring deltamon_v1.2.vrm / deltamon_swimsuits_v1.2.vrm",
+      "status": "RIGHTS_HOLD",
+      "remaining_actions_before_human_approval": [
+        "Obtain explicit written publication permission from BlendAI (or verify official BlendAI guideline permitting non-author public benchmark video distribution), OR re-render public videos using a CC0 / explicitly permitted VRM model (B-HOLD-001)."
+      ]
+    }
+  },
+  "gates": {
+    "G_A_THIRD_PARTY": {
+      "verdict": "VERIFIED_WITHIN_SCOPE",
+      "reason": "All R001 Code-Track Audit A holds resolved: 100.0% (80/80) SPDX-License-Identifier: AGPL-3.0-or-later on staging/src/ (A-HOLD-001), Quaternius mirror provenance disclosed & raw FBX excluded (A-HOLD-002), and staging/ATG_LICENSE_AUDIT_POLICY.md placed & hash-bound (A-HOLD-003)."
+    },
+    "G_B_MODEL_USAGE": {
+      "verdict": "HOLD",
+      "reason": "VRM non-bundling verified (0 .vrm files in staging/RC ZIP/release), but public video/screenshot permission for deltamon_v1.2.vrm remains UNKNOWN -> RIGHTS_HOLD (B-HOLD-001)."
+    },
+    "G_C_TRIBUTE": {
+      "verdict": "VERIFIED_WITHIN_SCOPE",
+      "reason": "C-HOLD-001 resolved and approved by HUMAN_OWNER at 2026-12-25T23:16:00+09:00; JA (Primary) / EN (Secondary) parity and anti-endorsement verified."
+    },
+    "G_D_CONSISTENCY": {
+      "verdict": "VERIFIED_WITHIN_SCOPE",
+      "reason": "Zero contradictions across A/B/C boundaries; 0 local-path/secret leaks; 100% SPDX coverage on staging/src/; language authority rules verified; UNKNOWN never promoted to VERIFIED_WITHIN_SCOPE."
+    },
+    "G_E_RELEASE": {
+      "verdict": "APPROVED_BY_HUMAN_CODE_TRACK_ONLY",
+      "reason": "Code Prerelease Track approved by HUMAN_OWNER at 2026-12-25T23:16:00+09:00; Model-Derived Media Track remains strictly RIGHTS_HOLD."
+    }
+  },
+  "human_owner_approval": {
+    "c_hold_001_tribute_approved": true,
+    "g_e_release_code_track_approved": true,
+    "approved_by": "HUMAN_OWNER",
+    "approved_at": "2026-12-25T23:16:00+09:00"
+  }
+}
